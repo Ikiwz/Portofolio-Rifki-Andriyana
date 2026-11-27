@@ -72,11 +72,11 @@ export default function ProjectModal({ project, onClose }) {
         <div className="p-6 space-y-6">
           {/* Thumbnail Preview */}
           {project.thumbnail && (
-            <div className="overflow-hidden rounded-xl border border-zinc-200/80 dark:border-white/10 bg-zinc-100 dark:bg-zinc-800/60 max-h-72">
+            <div className="overflow-hidden rounded-xl border border-zinc-200/80 dark:border-white/10 bg-zinc-100/80 dark:bg-zinc-950/60 flex items-center justify-center">
               <img
                 src={project.thumbnail}
                 alt={project.title}
-                className="w-full h-full max-h-72 object-cover"
+                className="w-full max-h-[420px] object-contain mx-auto"
               />
             </div>
           )}

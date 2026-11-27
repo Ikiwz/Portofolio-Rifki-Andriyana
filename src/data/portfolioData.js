@@ -136,6 +136,20 @@ export const portfolioData = {
             "Mengintegrasikan antarmuka aplikasi web dengan hardware kustom Braille USB Macropad 12-tombol untuk navigasi ujian secara taktil",
             "Melakukan pengujian sistem dan perbaikan bug agar aplikasi berjalan lancar saat digunakan peserta ujian",
           ],
+          documentation: {
+            buttonLabel: "Lihat Dokumentasi",
+            title: "Dokumentasi Proyek TUTUT — UPT Laboratorium Terpadu UMMI",
+            images: [
+              "/documentation/Tutut_1.jpeg",
+              "/documentation/Tutut_2.jpeg",
+              "/documentation/Tutut_3.jpeg",
+              "/documentation/Tutut_4.jpeg",
+            ],
+            caption:
+              "Dokumentasi implementasi dan pengujian platform ujian TOEFL berbasis web TUTUT bersama hardware Braille USB Macropad.",
+            externalUrl: "",
+            externalLabel: "Lihat Tautan",
+          },
         },
         {
           type: "work",
@@ -147,6 +161,38 @@ export const portfolioData = {
           achievements: [
             "Melakukan troubleshooting dan debugging langsung pada perakitan komponen hardware (ESP32/Arduino), komunikasi data (MQTT/HTTP), serta logika program dan game engine (Unity)",
             "Menyusun modul panduan praktikum, mengevaluasi tugas, UTS, UAS proyek akhir, serta merekap nilai akhir mahasiswa",
+          ],
+          documentations: [
+            {
+              buttonLabel: "Lihat Dokumentasi",
+              title: "Dokumentasi Kegiatan Asisten Praktikum",
+              images: [
+                "/documentation/Asistensi_1.jpeg",
+                "/documentation/Asistensi_2.jpeg",
+                "/documentation/Asistensi_3.jpeg",
+                "/documentation/Asistensi_4.jpeg",
+                "/documentation/Asistensi_5.jpeg",
+                "/documentation/Asistensi_6.jpeg",
+              ],
+              caption:
+                "Dokumentasi kegiatan bimbingan praktikum Mikrokontroler, IoT, dan Pemrograman Game di Universitas Muhammadiyah Sukabumi.",
+              externalUrl: "",
+              externalLabel: "Lihat Tautan",
+            },
+            {
+              type: "certificate",
+              buttonLabel: "Lihat Sertifikat",
+              title: "Sertifikat & Surat Tugas Asisten Praktikum",
+              images: [
+                "/certificate/Certificate_Mikro.jpg",
+                "/certificate/Certificate_IoT.jpg",
+                "/certificate/Certificate_Pemgame.jpg",
+              ],
+              caption:
+                "Bukti sertifikat dan penugasan resmi sebagai Asisten Praktikum di Universitas Muhammadiyah Sukabumi.",
+              externalUrl: "",
+              externalLabel: "Verifikasi Kredensial",
+            },
           ],
         },
         {
@@ -160,6 +206,21 @@ export const portfolioData = {
             "Merancang sistem manajemen hak akses (RBAC) untuk 4 peran pengguna: Admin, Pustakawan, Gugus Mutu, dan Kepala Perpustakaan",
             "Membangun alur persetujuan bertingkat (setuju/revisi) untuk 3 kategori dokumen: Dokumen Mutu, Surat Menyurat, dan Laporan",
           ],
+          documentation: {
+            buttonLabel: "Lihat Dokumentasi",
+            title: "Dokumentasi Pengembangan Sistem DokarDigi",
+            images: [
+              "/documentation/Dokardigi_1.jpg",
+              "/documentation/Dokardigi_2.jpg",
+              "/documentation/Dokardigi_3.jpg",
+              "/documentation/Dokardigi_4.jpg",
+              "/documentation/Dokardigi_5.jpeg",
+            ],
+            caption:
+              "Dokumentasi serah terima dan implementasi aplikasi e-Arsip DokarDigi untuk pengelolaan dokumen akreditasi Perpustakaan UMMI.",
+            externalUrl: "",
+            externalLabel: "Lihat Tautan",
+          },
         },
         {
           type: "research",
@@ -173,6 +234,22 @@ export const portfolioData = {
             "Melakukan pengujian integrasi hardware-software serta evaluasi usabilitas (USE Questionnaire) yang meraih skor 90,7%",
             "Menyusun artikel ilmiah hasil riset dan mempublikasikannya pada Jurnal TELKA terakreditasi SINTA 3",
           ],
+          documentation: {
+            buttonLabel: "Lihat Dokumentasi",
+            title: "Dokumentasi Riset & Publikasi Jurnal — Risetmu Batch VIII",
+            images: [
+              "/documentation/Sirami_1.jpeg",
+              "/documentation/Sirami_2.jpeg",
+              "/documentation/Sirami_3.jpeg",
+              "/documentation/Sirami_4.jpeg",
+              "/documentation/Sirami_5.jpeg",
+              "/documentation/Sirami_6.png",
+            ],
+            caption:
+              "Dokumentasi riset sistem penyiraman otomatis IoT & Augmented Reality (SIRAMI) beserta publikasi pada Jurnal TELKA terakreditasi SINTA 3.",
+            externalUrl: "https://doi.org/10.15575/telka.v11n3.411-421",
+            externalLabel: "Baca Jurnal",
+          },
         },
         {
           type: "education",
@@ -185,6 +262,17 @@ export const portfolioData = {
             "Kepanitiaan kampus: Divisi Pemandu pada kegiatan Masa Orientasi",
             "Bahasa: Indonesia (Native), Sunda (Native), Inggris (TOEFL EPT 460)",
           ],
+          documentation: {
+            type: "certificate",
+            buttonLabel: "Lihat Ijazah",
+            title: "Ijazah S1 Teknik Informatika — UMMI",
+            // Isi path foto ijazah di dalam array images (misal: ["/images/ijazah-s1.jpg"]). Jika kosong [], tombol tidak tampil.
+            images: [],
+            caption:
+              "Ijazah kelulusan Sarjana Teknik Informatika Universitas Muhammadiyah Sukabumi dengan IPK 3.95 / 4.00 (Predikat Cumlaude).",
+            externalUrl: "",
+            externalLabel: "Verifikasi Kredensial",
+          },
         },
         {
           type: "education",
@@ -195,6 +283,17 @@ export const portfolioData = {
           achievements: [
             "Menyelesaikan pendidikan menengah atas dengan fokus pada bidang sains dan teknologi",
           ],
+          documentation: {
+            type: "certificate",
+            buttonLabel: "Lihat Ijazah",
+            title: "Ijazah SMA Negeri 1 Cikembar",
+            // Isi path foto ijazah di dalam array images (misal: ["/images/ijazah-sma.jpg"]). Jika kosong [], tombol tidak tampil.
+            images: [],
+            caption:
+              "Ijazah kelulusan Pendidikan Menengah Atas jurusan Matematika dan Ilmu Pengetahuan Alam (MIPA) di SMA Negeri 1 Cikembar.",
+            externalUrl: "",
+            externalLabel: "Verifikasi Kredensial",
+          },
         },
       ],
     },
@@ -213,6 +312,20 @@ export const portfolioData = {
             "Integrated the web interface with custom 12-button Braille USB Macropad hardware for tactile exam navigation",
             "Conducted system testing and bug fixing to ensure smooth operation during live student examinations",
           ],
+          documentation: {
+            buttonLabel: "View Documentation",
+            title: "TUTUT Project Documentation — UMMI Integrated Laboratory",
+            images: [
+              "/documentation/Tutut_1.jpeg",
+              "/documentation/Tutut_2.jpeg",
+              "/documentation/Tutut_3.jpeg",
+              "/documentation/Tutut_4.jpeg",
+            ],
+            caption:
+              "Documentation of the implementation and testing of the TUTUT web-based TOEFL exam platform with the Braille USB Macropad hardware.",
+            externalUrl: "",
+            externalLabel: "View Link",
+          },
         },
         {
           type: "work",
@@ -224,6 +337,38 @@ export const portfolioData = {
           achievements: [
             "Performed hands-on troubleshooting and debugging for hardware assembly (ESP32/Arduino), protocol communication (MQTT/HTTP), and Unity game logic",
             "Authored practical lab modules, evaluated assignments, midterm/final projects, and compiled final student grades",
+          ],
+          documentations: [
+            {
+              buttonLabel: "View Documentation",
+              title: "Lab Practical Assistant Activity Documentation",
+              images: [
+                "/documentation/Asistensi_1.jpeg",
+                "/documentation/Asistensi_2.jpeg",
+                "/documentation/Asistensi_3.jpeg",
+                "/documentation/Asistensi_4.jpeg",
+                "/documentation/Asistensi_5.jpeg",
+                "/documentation/Asistensi_6.jpeg",
+              ],
+              caption:
+                "Documentation of mentoring sessions in Microcontroller, IoT, and Game Programming lab courses at Universitas Muhammadiyah Sukabumi.",
+              externalUrl: "",
+              externalLabel: "View Link",
+            },
+            {
+              type: "certificate",
+              buttonLabel: "View Certificate",
+              title: "Lab Practical Assistant Certificate & Assignment Letter",
+              images: [
+                "/certificate/Certificate_Mikro.jpg",
+                "/certificate/Certificate_IoT.jpg",
+                "/certificate/Certificate_Pemgame.jpg",
+              ],
+              caption:
+                "Official certificate and assignment proof as a Lab Practical Assistant at Universitas Muhammadiyah Sukabumi.",
+              externalUrl: "",
+              externalLabel: "Verify Credential",
+            },
           ],
         },
         {
@@ -237,6 +382,21 @@ export const portfolioData = {
             "Designed Role-Based Access Control (RBAC) for 4 user roles: Admin, Librarian, Quality Assurance Team, and Head of Library",
             "Implemented multi-tier approval workflows (approve/revise) for 3 document categories: Quality Documents, Correspondence, and Reports",
           ],
+          documentation: {
+            buttonLabel: "View Documentation",
+            title: "DokarDigi System Development Documentation",
+            images: [
+              "/documentation/Dokardigi_1.jpg",
+              "/documentation/Dokardigi_2.jpg",
+              "/documentation/Dokardigi_3.jpg",
+              "/documentation/Dokardigi_4.jpg",
+              "/documentation/Dokardigi_5.jpeg",
+            ],
+            caption:
+              "Handover and implementation documentation of the DokarDigi e-Archive application for UMMI Library accreditation document management.",
+            externalUrl: "",
+            externalLabel: "View Link",
+          },
         },
         {
           type: "research",
@@ -250,6 +410,22 @@ export const portfolioData = {
             "Executed hardware-software integration testing and usability evaluation (USE Questionnaire) achieving a 90.7% score",
             "Authored and published the research paper in Jurnal TELKA (SINTA 3 accredited)",
           ],
+          documentation: {
+            buttonLabel: "View Documentation",
+            title: "Research Documentation & Journal Publication — Risetmu Batch VIII",
+            images: [
+              "/documentation/Sirami_1.jpeg",
+              "/documentation/Sirami_2.jpeg",
+              "/documentation/Sirami_3.jpeg",
+              "/documentation/Sirami_4.jpeg",
+              "/documentation/Sirami_5.jpeg",
+              "/documentation/Sirami_6.png",
+            ],
+            caption:
+              "Research documentation of the IoT & Augmented Reality automated watering system (SIRAMI) and its publication in SINTA 3 accredited Jurnal TELKA.",
+            externalUrl: "https://doi.org/10.15575/telka.v11n3.411-421",
+            externalLabel: "Read Journal",
+          },
         },
         {
           type: "education",
@@ -262,6 +438,17 @@ export const portfolioData = {
             "Campus Committee: Mentor Division for Student Orientation Program",
             "Languages: Indonesian (Native), Sundanese (Native), English (TOEFL EPT 460)",
           ],
+          documentation: {
+            type: "certificate",
+            buttonLabel: "View Diploma",
+            title: "B.Sc. in Computer Science Diploma — UMMI",
+            // Add diploma photo paths inside images (e.g. ["/images/ijazah-s1.jpg"]). If empty [], the button stays hidden.
+            images: [],
+            caption:
+              "Graduation diploma for Bachelor of Informatics Engineering at Universitas Muhammadiyah Sukabumi with a 3.95 / 4.00 GPA (Cumlaude).",
+            externalUrl: "",
+            externalLabel: "Verify Credential",
+          },
         },
         {
           type: "education",
@@ -272,6 +459,17 @@ export const portfolioData = {
           achievements: [
             "Completed secondary education with a strong foundation in science and mathematics",
           ],
+          documentation: {
+            type: "certificate",
+            buttonLabel: "View Diploma",
+            title: "SMA Negeri 1 Cikembar High School Diploma",
+            // Add diploma photo paths inside images (e.g. ["/images/ijazah-sma.jpg"]). If empty [], the button stays hidden.
+            images: [],
+            caption:
+              "Graduation diploma from Senior High School majoring in Mathematics and Natural Sciences (MIPA) at SMA Negeri 1 Cikembar.",
+            externalUrl: "",
+            externalLabel: "Verify Credential",
+          },
         },
       ],
     },

@@ -40,12 +40,12 @@ function ProjectCard({ project, onClick }) {
 
       <div className="relative z-10">
         {/* Thumbnail */}
-        <div className="h-44 overflow-hidden bg-gradient-to-br from-zinc-100 to-zinc-200 dark:from-zinc-800 dark:to-zinc-900 flex items-center justify-center">
+        <div className="aspect-[16/10] w-full overflow-hidden bg-zinc-100/80 dark:bg-zinc-950/60 flex items-center justify-center">
           {project.thumbnail ? (
             <img
               src={project.thumbnail}
               alt={project.title}
-              className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              className="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105"
             />
           ) : (
             <Layers size={40} className="text-zinc-300 dark:text-zinc-700" />
