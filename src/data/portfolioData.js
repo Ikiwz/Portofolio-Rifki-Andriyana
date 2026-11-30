@@ -161,6 +161,8 @@ export const portfolioData = {
           achievements: [
             "Melakukan troubleshooting dan debugging langsung pada perakitan komponen hardware (ESP32/Arduino), komunikasi data (MQTT/HTTP), serta logika program dan game engine (Unity)",
             "Menyusun modul panduan praktikum, mengevaluasi tugas, UTS, UAS proyek akhir, serta merekap nilai akhir mahasiswa",
+            "Mendata inventaris alat praktikum (jumlah, kondisi baik/rusak, dan kebutuhan pengadaan) di awal semester, serta memeriksa kesiapan perangkat beberapa hari sebelum sesi praktikum untuk meminimalkan kendala teknis",
+            "Melakukan Quality Control (QC) pada proyek akhir mahasiswa melalui pengujian fungsionalitas alat saat presentasi UAS, serta menangani kendala teknis (troubleshooting) secara langsung",
           ],
           documentations: [
             {
@@ -337,6 +339,8 @@ export const portfolioData = {
           achievements: [
             "Performed hands-on troubleshooting and debugging for hardware assembly (ESP32/Arduino), protocol communication (MQTT/HTTP), and Unity game logic",
             "Authored practical lab modules, evaluated assignments, midterm/final projects, and compiled final student grades",
+            "Audited laboratory equipment inventory (quantity, functional/damaged condition, and procurement needs) at the start of the semester, and conducted pre-lab hardware readiness checks to minimize technical disruptions",
+            "Performed Quality Control (QC) on students' final projects by testing hardware functionality during final exam (UAS) presentations and executing real-time technical troubleshooting",
           ],
           documentations: [
             {
